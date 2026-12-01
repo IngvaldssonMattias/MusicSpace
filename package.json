@@ -1,0 +1,22 @@
+{
+  "name": "musicspace",
+  "version": "1.0.0",
+  "description": "A web app where music listeners log albums they have listened to, rate them and write short reviews. Album data comes from the open MusicBrainz API.",
+  "directories": {
+    "doc": "docs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IngvaldssonMattias/MusicSpace.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/IngvaldssonMattias/MusicSpace/issues"
+  },
+  "homepage": "https://github.com/IngvaldssonMattias/MusicSpace#readme"
+}
