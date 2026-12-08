@@ -13,10 +13,17 @@
   "author": "",
   "license": "ISC",
   "private": true,
-  "workspaces": ["apps/*", "packages/*"],
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
   "type": "module",
   "bugs": {
     "url": "https://github.com/IngvaldssonMattias/MusicSpace/issues"
   },
-  "homepage": "https://github.com/IngvaldssonMattias/MusicSpace#readme"
+  "homepage": "https://github.com/IngvaldssonMattias/MusicSpace#readme",
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "typescript": "^7.0.2"
+  }
 }
