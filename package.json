@@ -18,8 +18,9 @@
     "packages/*"
   ],
   "type": "module",
-    "scripts": {
-    "test": "npm test --workspaces --if-present"
+  "scripts": {
+    "test": "npm test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present"
   },
   "bugs": {
     "url": "https://github.com/IngvaldssonMattias/MusicSpace/issues"
